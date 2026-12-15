@@ -1,0 +1,14 @@
+Indicador,Valor
+Media general t/ha,0.946527777778
+CV residual (%),26.0819593157
+Eta cuadrado parcial de cultivar,0.89988677395
+Shapiro W,0.991452181412
+Shapiro p orientativo,0.998612283349
+Brown-Forsythe F,1.35192451312
+Brown-Forsythe p orientativo,0.288128797766
+Umbral exploratorio Cook,0.166666666667
+Tukey diferencia crítica t/ha,0.567157963044
+Semilla,2026
+Permutaciones,99999
+Simulaciones F ≥ observado,0
+p Monte Carlo condicional,1e-05

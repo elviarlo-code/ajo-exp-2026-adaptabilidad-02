@@ -1,0 +1,49 @@
+campana,bloque,tratamiento,cultivar,ue_id,codigo_parcela,cosecha_id,numero_cosecha,fecha_cosecha,n_bulbos_cosecha,peso_total_bulbos_g,nota_foto,n_bulbos_original,n_fichas_asignadas,cambio_conteo,estado_conteo,peso_fichas_30d_g,diferencia_peso_g
+2026,B1,T1,INIA 105 Donajus,B1_T1,101,B1_T1_C1,1,2026-09-16,0,0,Blanco · Mortalidad total confirmada,0,0,0,Cero confirmado,,
+2026,B1,T1,INIA 105 Donajus,B1_T1,101,B1_T1_C2,2,2026-10-15,0,0,Blanco · Mortalidad total confirmada,0,0,0,Cero confirmado,,
+2026,B1,T2,Ajo Blanco INIA,B1_T2,102,B1_T2_C1,1,2026-09-16,13,281.5,Lectura confirmada,24,13,-11,Actualizado por fichas,118.76,-162.74
+2026,B1,T2,Ajo Blanco INIA,B1_T2,102,B1_T2_C2,2,2026-10-15,38,409,,33,38,5,Actualizado por fichas,360.2,-48.8
+2026,B1,T3,Ajo Chino,B1_T3,103,B1_T3_C1,1,2026-09-16,3,13.5,,3,3,0,Coincide,11.01,-2.49
+2026,B1,T3,Ajo Chino,B1_T3,103,B1_T3_C2,2,2026-10-15,22,489.5,,26,22,-4,Actualizado por fichas,270.13,-219.37
+2026,B1,T4,Ajo Kyan,B1_T4,104,B1_T4_C1,1,2026-09-16,17,185,,27,17,-10,Actualizado por fichas,130.03,-54.97
+2026,B1,T4,Ajo Kyan,B1_T4,104,B1_T4_C2,2,2026-10-15,0,0,Guion · Sin cosecha confirmada,0,0,0,Cero confirmado,,
+2026,B1,T5,Ajo Santeño,B1_T5,105,B1_T5_C1,1,2026-09-16,36,679,,37,36,-1,Actualizado por fichas,626.41,-52.59
+2026,B1,T5,Ajo Santeño,B1_T5,105,B1_T5_C2,2,2026-10-15,13,250.5,,13,13,0,Coincide,238.76,-11.74
+2026,B1,T6,Ajo Cañetano,B1_T6,106,B1_T6_C1,1,2026-09-16,15,256.5,,20,15,-5,Actualizado por fichas,149.31,-107.19
+2026,B1,T6,Ajo Cañetano,B1_T6,106,B1_T6_C2,2,2026-10-15,0,0,Guion · Sin cosecha confirmada,0,0,0,Cero confirmado,,
+2026,B2,T1,INIA 105 Donajus,B2_T1,203,B2_T1_C1,1,2026-09-16,18,163,,25,18,-7,Actualizado por fichas,106.46,-56.54
+2026,B2,T1,INIA 105 Donajus,B2_T1,203,B2_T1_C2,2,2026-10-15,2,24.5,,2,2,0,Coincide,14.29,-10.21
+2026,B2,T2,Ajo Blanco INIA,B2_T2,204,B2_T2_C1,1,2026-09-16,16,210.5,,16,16,0,Coincide,205.53,-4.97
+2026,B2,T2,Ajo Blanco INIA,B2_T2,204,B2_T2_C2,2,2026-10-15,39,906.5,,39,39,0,Coincide,381.32,-525.18
+2026,B2,T3,Ajo Chino,B2_T3,205,B2_T3_C1,1,2026-09-16,6,124,,9,6,-3,Actualizado por fichas,62.32,-61.68
+2026,B2,T3,Ajo Chino,B2_T3,205,B2_T3_C2,2,2026-10-15,24,485,,24,24,0,Coincide,410.08,-74.92
+2026,B2,T4,Ajo Kyan,B2_T4,201,B2_T4_C1,1,2026-09-16,0,0,Guion · Mortalidad total confirmada,0,0,0,Cero confirmado,,
+2026,B2,T4,Ajo Kyan,B2_T4,201,B2_T4_C2,2,2026-10-15,0,0,Guion · Mortalidad total confirmada,0,0,0,Cero confirmado,,
+2026,B2,T5,Ajo Santeño,B2_T5,206,B2_T5_C1,1,2026-09-16,27,691.5,,36,27,-9,Actualizado por fichas,371.96,-319.54
+2026,B2,T5,Ajo Santeño,B2_T5,206,B2_T5_C2,2,2026-10-15,10,179,,9,10,1,Actualizado por fichas,163.98,-15.02
+2026,B2,T6,Ajo Cañetano,B2_T6,202,B2_T6_C1,1,2026-09-16,18,285,,26,18,-8,Actualizado por fichas,178.43,-106.57
+2026,B2,T6,Ajo Cañetano,B2_T6,202,B2_T6_C2,2,2026-10-15,0,0,Guion · Sin cosecha confirmada,0,0,0,Cero confirmado,,
+2026,B3,T1,INIA 105 Donajus,B3_T1,302,B3_T1_C1,1,2026-09-16,22,207,,34,22,-12,Actualizado por fichas,150.98,-56.02
+2026,B3,T1,INIA 105 Donajus,B3_T1,302,B3_T1_C2,2,2026-10-15,0,0,Guion · Sin cosecha confirmada,0,0,0,Cero confirmado,,
+2026,B3,T2,Ajo Blanco INIA,B3_T2,306,B3_T2_C1,1,2026-09-16,19,283,,19,19,0,Coincide,252.82,-30.18
+2026,B3,T2,Ajo Blanco INIA,B3_T2,306,B3_T2_C2,2,2026-10-15,33,835.5,,33,33,0,Coincide,391.02,-444.48
+2026,B3,T3,Ajo Chino,B3_T3,301,B3_T3_C1,1,2026-09-16,9,157.5,,8,9,1,Actualizado por fichas,173.38,15.88
+2026,B3,T3,Ajo Chino,B3_T3,301,B3_T3_C2,2,2026-10-15,13,383.5,Lectura confirmada,17,13,-4,Actualizado por fichas,213.83,-169.67
+2026,B3,T4,Ajo Kyan,B3_T4,305,B3_T4_C1,1,2026-09-16,20,358,Lectura confirmada,36,20,-16,Actualizado por fichas,193.38,-164.62
+2026,B3,T4,Ajo Kyan,B3_T4,305,B3_T4_C2,2,2026-10-15,1,23,,1,1,0,Coincide,25.45,2.45
+2026,B3,T5,Ajo Santeño,B3_T5,303,B3_T5_C1,1,2026-09-16,46,746,,47,46,-1,Actualizado por fichas,694.43,-51.57
+2026,B3,T5,Ajo Santeño,B3_T5,303,B3_T5_C2,2,2026-10-15,5,84,,5,5,0,Coincide,75.29,-8.71
+2026,B3,T6,Ajo Cañetano,B3_T6,304,B3_T6_C1,1,2026-09-16,29,411.5,,33,29,-4,Actualizado por fichas,310.52,-100.98
+2026,B3,T6,Ajo Cañetano,B3_T6,304,B3_T6_C2,2,2026-10-15,0,0,Guion · Sin cosecha confirmada,0,0,0,Cero confirmado,,
+2026,B4,T1,INIA 105 Donajus,B4_T1,406,B4_T1_C1,1,2026-09-16,21,224,,21,21,0,Coincide,152.36,-71.64
+2026,B4,T1,INIA 105 Donajus,B4_T1,406,B4_T1_C2,2,2026-10-15,1,67,,1,1,0,Coincide,8.98,-58.02
+2026,B4,T2,Ajo Blanco INIA,B4_T2,405,B4_T2_C1,1,2026-09-16,7,190.5,,7,7,0,Coincide,130.91,-59.59
+2026,B4,T2,Ajo Blanco INIA,B4_T2,405,B4_T2_C2,2,2026-10-15,40,1356.5,,40,40,0,Coincide,575.84,-780.66
+2026,B4,T3,Ajo Chino,B4_T3,404,B4_T3_C1,1,2026-09-16,1,86,,1,1,0,Coincide,26.45,-59.55
+2026,B4,T3,Ajo Chino,B4_T3,404,B4_T3_C2,2,2026-10-15,34,886,,34,34,0,Coincide,721.18,-164.82
+2026,B4,T4,Ajo Kyan,B4_T4,403,B4_T4_C1,1,2026-09-16,20,321,,23,20,-3,Actualizado por fichas,216.72,-104.28
+2026,B4,T4,Ajo Kyan,B4_T4,403,B4_T4_C2,2,2026-10-15,0,0,Guion · Sin cosecha confirmada,0,0,0,Cero confirmado,,
+2026,B4,T5,Ajo Santeño,B4_T5,402,B4_T5_C1,1,2026-09-16,31,577,,31,31,0,Coincide,505.1,-71.9
+2026,B4,T5,Ajo Santeño,B4_T5,402,B4_T5_C2,2,2026-10-15,14,355,,14,14,0,Coincide,280.63,-74.37
+2026,B4,T6,Ajo Cañetano,B4_T6,401,B4_T6_C1,1,2026-09-16,31,444.5,,36,31,-5,Actualizado por fichas,343.38,-101.12
+2026,B4,T6,Ajo Cañetano,B4_T6,401,B4_T6_C2,2,2026-10-15,0,0,Guion · Sin cosecha confirmada,0,0,0,Cero confirmado,,

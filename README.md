@@ -6,7 +6,7 @@
 
 Diseño de bloques completos al azar (DBCA), seis cultivares y cuatro bloques: **24 unidades experimentales**. Evaluar supervivencia, formación de bulbos, productividad y características morfológicas ante las condiciones restrictivas de la campaña de siembra temprana 2026. Se mantiene el diseño original y no se descartan parcelas con mortalidad total.
 
-**Tratamientos:** T1 INIA 105 Donajus; T2 Ajo Blanco INIA; T3 Ajo Chino; T4 Ajo Kiyan/Kyan (denominación por validar); T5 Ajo Santeño; T6 Ajo Cañetano.
+**Tratamientos:** T1 INIA 105 Donajus; T2 Ajo Blanco INIA; T3 Ajo Chino; T4 Ajo Kyan; T5 Ajo Santeño; T6 Ajo Cañetano.
 
 **Localidad de ejecución única: Vista Florida.** No se instaló el ensayo de ajo en Íllimo.
 
@@ -29,24 +29,23 @@ Dos surcos nominales de 4 m: uno con una hilera y otro con dos hileras. Si se co
 ## Reglas de medición y análisis
 
 - Pesar todos los bulbos del lote por U.E. antes de clasificar y registrar cada bulbo por separado.
-- Mantener separados aptitud física, calibre y condición comercial (umbrales por documentar).
+- Mantener separados aptitud física, calibre y condición comercial (C5+ desde 46 mm).
 - Mortalidad completa constatada implica supervivencia 0 y producción 0; un campo no medido permanece vacío.
 - La U.E. es la unidad de inferencia estadística; los bulbos individuales son submuestras.
 - Supervivencia: conteos binomiales por U.E. y control de bloque; productividad: peso de toda la U.E., incluido cero real.
 - Comparación 2025–2026: exploratoria, porque cambiaron simultáneamente fecha, suelo y ambiente meteorológico.
 - No sobrescribir datos crudos; generar cálculos derivados en Python y conservar versiones.
 
-## Archivos de evaluación
+## Avance de la campaña
 
-Se prepararon tres libros XLSX para colocar en `data/raw/`:
+Fases 1 a 7 completadas en Vista Florida. Ver [plan](docs/plan_estadistico_2026.md), [reproducción](docs/procesamiento_2026.md), [auditoría](results/auditoria_2026.md), [síntesis](manuscript/integracion_2026.md) e [informe gráfico](results/fase7/Adaptabilidad_2026.pdf).
 
-1. `01_Evaluacion_UE_ajo_2026.xlsx` — censos, producción y geometría.
-2. `02_Evaluacion_bulbos_ajo_2026.xlsx` — peso, diámetros, dientes y calidad por bulbo.
-3. `03_Evaluacion_clima_suelo_ajo_2026.xlsx` — meteorología y análisis de suelo.
+Fuentes vigentes en data/raw para el análisis de 24 parcelas y 714 fichas
 
-## Investigación relacionada
+- 01_Evaluacion_UE_ajo_2026_v6.xlsx
+- 02_Bulbos_ajo_2026_estadistica_v2.xlsx
+- calibre_mercosur_coma.csv
 
-- [Ajo experimental 2025](https://github.com/elviarlo-code/ajo-exp-2025-adaptabilidad-01)
-- [Hoja de ruta ajo 2030](https://github.com/elviarlo-code/ajo-tecnologia-2030)
+La [fase 8](docs/fase8.md) queda abierta. El 17 de abril es la fecha del Excel, pendiente de cotejo con el informe parcial.
 
-**Responsable técnico:** Ing. Víctor Ramírez Lora. **Estado:** plantillas y protocolos; mediciones reales pendientes de incorporación.
+**Responsable técnico** Ing. Víctor Ramírez Lora. [Ensayo 2025](https://github.com/elviarlo-code/ajo-exp-2025-adaptabilidad-01) · [Hoja de ruta 2030](https://github.com/elviarlo-code/ajo-tecnologia-2030)
