@@ -46,6 +46,6 @@ Fuentes vigentes en data/raw para el análisis de 24 parcelas y 714 fichas
 - 02_Bulbos_ajo_2026_estadistica_v2.xlsx
 - calibre_mercosur_coma.csv
 
-La [fase 8](docs/fase8.md) queda abierta. El 17 de abril es la fecha del Excel, pendiente de cotejo con el informe parcial.
+La [fase 8](docs/fase8.md) queda abierta. Se confirmó la siembra el 17 de abril de 2026 y un [riego acumulado](data/processed/riegos_2026.csv) de 15,768 m³ por parcela en 29 sesiones.
 
 **Responsable técnico** Ing. Víctor Ramírez Lora. [Ensayo 2025](https://github.com/elviarlo-code/ajo-exp-2025-adaptabilidad-01) · [Hoja de ruta 2030](https://github.com/elviarlo-code/ajo-tecnologia-2030)
